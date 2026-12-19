@@ -5,19 +5,19 @@ Ketua kelompok mengirimkan satu tautan folder GitHub publik yang memuat berkas k
 
 | Agenda | Batas waktu | Tempat pengumpulan |
 | --- | --- | --- |
-| Berkas kelompok | [tanggal dan jam] | [kanal pengumpulan] |
-| Logbook individu | [tanggal dan jam] | [formulir atau lembar tautan] |
+| Berkas kelompok | 20 Desember 2026, 00:00 WIB | kuliah2.itera.ac.id |
+| Logbook individu | 20 Desember 2026, 00:00 WIB | Kuliah2.itera.ac.id |
 | Susulan LoA | [tanggal dan jam] | Folder artikel pada tautan kelompok yang sama |
 
 ## Identitas kelompok
 
 | Keterangan | Isian |
 | --- | --- |
-| Kelompok dan kelas | [nomor kelompok] · [kelas] |
-| Desa mitra | [desa, kecamatan, kabupaten] |
-| Judul proyek | [judul] |
-| Produk | [nama dan fungsi utama] |
-| Ketua dan anggota | [nama ketua] · [nama anggota] |
+| Kelompok dan kelas | 11 · Kapita Selekta-RB |
+| Desa mitra | Desa Sabah Balau, kecamatan Tanjung Bintang, Kabupaten Lampung Selatan |
+| Judul proyek | Pemberdayaan Kader Kesehatan Desa Sabah Balau melalui Implementasi Sistem Posyandu Digital Terintegrasi |
+| Produk | Posyandu Terpadu, Sistem ini digunakan untuk melakukan pencatatan posyandu desa Sabah Balau |
+| Ketua dan anggota | Sena Permatasari · Nicholas Tindaon, Wulandari Lubis, Stevan Immanuel Simbolon, Sere Sri Rezeki Sinaga, Rakha Daffa Tama Truski, Ambrosius Kristian Jalu U |
 
 ## Daftar berkas kelompok
 
