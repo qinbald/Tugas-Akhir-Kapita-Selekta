@@ -6,8 +6,8 @@ Pada [hari, tanggal] di [tempat], kedua pihak berikut melaksanakan serah terima 
 
 | Pihak | Nama | Kedudukan |
 | --- | --- | --- |
-| Penyerah | [nama] | Ketua kelompok [nomor] |
-| Penerima | [nama] | [jabatan] Desa [nama desa] |
+| Penyerah | Sena Permatasari | Ketua kelompok 11 |
+| Penerima | Erpandi | Sekretasis Desa Sabah Balau |
 
 Pihak penyerah menyerahkan dan pihak penerima menerima komponen yang tercatat di bawah ini sesuai kondisi saat pemeriksaan bersama.
 
