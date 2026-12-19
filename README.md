@@ -17,7 +17,7 @@ Ketua kelompok mengirimkan satu tautan folder GitHub publik yang memuat berkas k
 | Desa mitra | Desa Sabah Balau, kecamatan Tanjung Bintang, Kabupaten Lampung Selatan |
 | Judul proyek | Pemberdayaan Kader Kesehatan Desa Sabah Balau melalui Implementasi Sistem Posyandu Digital Terintegrasi |
 | Produk | Posyandu Terpadu, Sistem ini digunakan untuk melakukan pencatatan posyandu desa Sabah Balau |
-| Ketua dan anggota | Sena Permatasari · Nicholas Tindaon, Wulandari Lubis, Stevan Immanuel Simbolon, Sere Sri Rezeki Sinaga, Rakha Daffa Tama Truski, Ambrosius Kristian Jalu U |
+| Ketua dan anggota | Sena Permatasari · Wulandari Lubis, Stevan Immanuel Simbolon, Sere Sri Rezeki Sinaga, Rakha Daffa Tama Truski, Ambrosius Kristian Jalu U |
 
 ## Daftar berkas kelompok
 

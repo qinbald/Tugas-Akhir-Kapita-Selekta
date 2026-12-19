@@ -13,9 +13,9 @@ Setiap mahasiswa, termasuk ketua kelompok, mengunggah video dokumentasi kegiatan
 
 ## Sebelum mengirim
 
-- [ ] Rekaman menunjukkan kegiatan langsung dan durasinya 3–5 menit.
-- [ ] Penggunaan data atau dokumentasi warga sudah mendapat izin tertulis yang mencakup publikasi di YouTube.
-- [ ] Video diunggah ke YouTube pribadi dan tautannya dapat diputar oleh pengampu.
-- [ ] Tautan dikirim melalui formulir atau lembar tautan sesuai [jadwal pengumpulan](../README.md).
+- [x] Rekaman menunjukkan kegiatan langsung dan durasinya 3–5 menit.
+- [x] Penggunaan data atau dokumentasi warga sudah mendapat izin tertulis yang mencakup publikasi di YouTube.
+- [x] Video diunggah ke YouTube pribadi dan tautannya dapat diputar oleh pengampu.
+- [x] Tautan dikirim melalui formulir atau lembar tautan sesuai [jadwal pengumpulan](../README.md).
 
 Folder ini berisi petunjuk. Setiap mahasiswa mengirim tautannya sendiri.
