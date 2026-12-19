@@ -2,35 +2,34 @@
 
 **Proyek SDGs Desa · Kapita Selekta · Institut Teknologi Sumatera**
 
-Pada [hari, tanggal] di [tempat], kedua pihak berikut melaksanakan serah terima produk [nama produk] untuk Desa [nama desa].
+Pada [hari, tanggal] di [tempat], kedua pihak berikut melaksanakan serah terima produk Web Posyandu untuk Desa Sabah Balau.
 
 | Pihak | Nama | Kedudukan |
 | --- | --- | --- |
-| Penyerah | Sena Permatasari | Ketua kelompok 11 |
-| Penerima | Erpandi | Sekretasis Desa Sabah Balau |
+| Penyerah | Sena Permatasari | Ketua Kelompok 11 |
+| Penerima | Erpandi | Sekretaris Desa Sabah Balau |
 
 Pihak penyerah menyerahkan dan pihak penerima menerima komponen yang tercatat di bawah ini sesuai kondisi saat pemeriksaan bersama.
 
 | Komponen | Versi, jumlah atau lokasi | Kondisi dan catatan |
 | --- | --- | --- |
-| [produk] | [isi] | [hasil uji fungsi] |
-| Panduan pengguna | [isi] | [isi] |
-| [akses pengelolaan atau komponen lain] | [cara penyerahan tanpa kata sandi] | [isi] |
+| Web Posyandu | Final, 1 buah | Baik |
+| Panduan pengguna | Admin, 1 buah | Perlu melengkapi buku panduan kader |
 
 ## Rencana hosting dan pemeliharaan
 
 | Aspek | Kesepakatan kedua pihak |
 | --- | --- |
-| Layanan hosting dan alamat produk | [layanan, URL atau alasan jika berjalan secara lokal] |
-| Masa aktif, biaya dan perpanjangan | [periode, pembiayaan dan pihak yang memperpanjang] |
-| Penanggung jawab dari mitra desa | [nama, jabatan dan kanal dinas] |
-| Pemeliharaan dan pencadangan | [tugas, pelaksana dan jadwal] |
-| Tindak lanjut | [kendala, penanggung jawab dan target penyelesaian] |
+| Layanan hosting dan alamat produk | Menggunakan layanan Vercel dan Supabase ([URL produk]) |
+| Masa aktif, biaya dan perpanjangan | Masa aktif tidak terbatas (paket gratis, tanpa biaya maupun masa perpanjangan) |
+| Penanggung jawab dari mitra desa | Erpandi, Sekretaris Desa Sabah Balau |
+| Pemeliharaan dan pencadangan | Developer kelompok 11, saat ada keluhan dari pihak desa |
+| Tindak lanjut | Melengkapi buku panduan untuk kader Posyandu, penanggung jawab: Kelompok 11, target penyelesaian: 19 Desember 2026 |
 
 Berita acara ini dibuat sebagai bukti serah terima sesuai rincian dan kesepakatan di atas.
 
 | Yang menyerahkan | Yang menerima |
 | --- | --- |
-| Ketua kelompok [nomor] | Perwakilan Desa [nama desa] |
-| [tanda tangan] | [tanda tangan mitra desa] |
-| [nama lengkap] | [nama lengkap dan jabatan] |
+| Ketua Kelompok 11 | Perwakilan Desa Sabah Balau |
+| ![ttdKetua](../image/ttdKetua.png) | ![ttdSekdes](../image/ttdSekdes.png) |
+| Sena Permatasari | Erpandi, Sekretaris Desa |
