@@ -2,7 +2,7 @@
 
 **Proyek SDGs Desa · Kapita Selekta · Institut Teknologi Sumatera**
 
-Pada [hari, tanggal] di [tempat], kedua pihak berikut melaksanakan serah terima produk Web Posyandu untuk Desa Sabah Balau.
+Pada 22 November 2026 di Jalan Sinar Harapan, Lampung Selatan, kedua pihak berikut melaksanakan serah terima produk Web Posyandu untuk Desa Sabah Balau.
 
 | Pihak | Nama | Kedudukan |
 | --- | --- | --- |
