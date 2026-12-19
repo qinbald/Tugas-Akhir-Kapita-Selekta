@@ -1,15 +1,12 @@
 # Tautan luaran proyek SDGs Desa
 
-**Kelompok [nomor] · Desa [desa] · [judul proyek]**
-
-Ganti setiap isian dengan URL lengkap yang dapat dibuka tanpa masuk akun. Jika artikel ilmiah belum tersedia, tuliskan statusnya. Perbarui tabel saat ada luaran susulan.
+**Kelompok 11 · Desa Sabah Balau · Pemberdayaan Kader Kesehatan Desa Sabah Balau melalui Implementasi Sistem Posyandu Digital Terintegrasi**
 
 | Luaran | URL publik | Status dan tanggal pemeriksaan |
 | --- | --- | --- |
-| Folder GitHub kelompok | [URL] | [isi] |
-| Produk atau repositori | [URL] | [isi] |
+| Folder GitHub kelompok | https://github.com/qinbald/Tugas-Akhir-Kapita-Selekta.git | Selesai, 19 Desember 2026 |
+| Produk atau repositori | https://github.com/qinbald/Sistem-Informasi-Posyandu.git | Selesai, 19 Desember 2026 |
 | Video demonstrasi produk | [URL] | [isi] |
-| Artikel media massa | [URL] | [isi] |
+| Artikel media massa | https://www.kompasiana.com/130stevanimmanuelsimbolon9448/6ae47c94c925c45af04c01a2/cegah-data-balita-tertukar-posyandu-sabah-balau-siap-beralih-ke-digital | Selesai, 30 Oktober 2026|
 | Artikel ilmiah (opsional) | [URL jika tersedia] | [isi] |
 
-Buka setiap tautan dari jendela privat dan pastikan isinya sesuai. Kirim tautan logbook individu melalui formulir yang ditetapkan pengampu.
