@@ -20,7 +20,7 @@ Pihak penyerah menyerahkan dan pihak penerima menerima komponen yang tercatat di
 
 | Aspek | Kesepakatan kedua pihak |
 | --- | --- |
-| Layanan hosting dan alamat produk | Menggunakan layanan Vercel dan Supabase ([URL produk]) |
+| Layanan hosting dan alamat produk | Menggunakan layanan Vercel dan Supabase (https://posyandusabahbalau.vercel.app/) |
 | Masa aktif, biaya dan perpanjangan | Masa aktif tidak terbatas (paket gratis, tanpa biaya maupun masa perpanjangan) |
 | Penanggung jawab dari mitra desa | Erpandi, Sekretaris Desa Sabah Balau |
 | Pemeliharaan dan pencadangan | Developer kelompok 11, saat ada keluhan dari pihak desa |
